@@ -1,5 +1,7 @@
 Welcome to the simplest_example_meteor_job_collection wiki!
 
-I created a CoffeeScript fork at: https://github.com/tankersleyj/simplest_example_meteor_job_collection
+Excellent minimal example of job-collection, Very helpful, Thank you.
+
+CoffeeScript version (fork) now also available at: https://github.com/tankersleyj/simplest_example_meteor_job_collection
 
 
