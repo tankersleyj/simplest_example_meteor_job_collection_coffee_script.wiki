@@ -1,12 +1,9 @@
-I tried to pull the "meteor-job-collection-playground" package into a large application sandbox, but aborted due to too many library dependencies, instead I found the minimal "simplest_example" example below.
+However "meteor-job-collection-playground" also has library dependencies that lpgeiger's minimal "simplest_example" example below does not.
 
-Job playground (very functional but also requires many library dependencies) at:
-https://github.com/vsivsi/meteor-job-collection-playground
+Job playground: https://github.com/vsivsi/meteor-job-collection-playground
 
-Minimal "job-collection" example at: 
-https://github.com/lpgeiger/simplest_example_meteor_job_collection
+Simple "job-collection" example: https://github.com/lpgeiger/simplest_example_meteor_job_collection
 
-CoffeeScript version (fork) at: 
-https://github.com/tankersleyj/simplest_example_meteor_job_collection
+Simple CoffeeScript: https://github.com/tankersleyj/simplest_example_meteor_job_collection
 
 
