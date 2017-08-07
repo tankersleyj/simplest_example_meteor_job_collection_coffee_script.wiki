@@ -1,4 +1,5 @@
 Vaughn Iverson's "meteor-job-collection" example links:  
+*main library: https://github.com/vsivsi/meteor-job-collection*  
 
 quick examples:  
 [atmospherejs quick-example](https://atmospherejs.com/vsivsi/job-collection#user-content-quick-example)  
